@@ -79,7 +79,7 @@ resource "betteruptime_monitor" "playwright" {
 resource "betteruptime_monitor" "status" {
   # Use your own domain here - expiration_policy_id is a per-domain setting
   # (subdomains included), shared by every monitor on that domain
-  url                  = "https://my-${random_pet.unique.id}-domain.com"
+  url                  = "https://my-${random_pet.unique.id}-app.herokuapp.com"
   monitor_type         = "status"
   monitor_group_id     = betteruptime_monitor_group.this.id
   expiration_policy_id = betteruptime_policy.this.id
