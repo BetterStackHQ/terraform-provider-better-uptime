@@ -36,6 +36,12 @@ builds:
 archives:
 - format: zip
   name_template: '{{ .ProjectName }}_{{ .Version }}_{{ .Os }}_{{ .Arch }}'
+  # THIRD_PARTY_NOTICES: the notices the licenses of the provider's dependencies require
+  # (scripts/third_party_notices.rb). A file missing here fails the release.
+  files:
+    - LICENSE
+    - README.md
+    - THIRD_PARTY_NOTICES
 checksum:
   name_template: '{{ .ProjectName }}_{{ .Version }}_SHA256SUMS'
   algorithm: sha256
