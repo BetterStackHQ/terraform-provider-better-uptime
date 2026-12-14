@@ -247,15 +247,41 @@ module ThirdPartyNotices
       out << "  Authors: #{pkg.authors.join(', ')}\n" unless pkg.authors.to_a.empty?
     end
     # One license file can hold several licenses (a project's own and those of code it copied in).
-    groups = packages.group_by { [normalize(_1.text), _1.notice && normalize(_1.notice)] }
+    # Texts that differ only in their copyright lines share one copy, with each package's copyright
+    # lines listed above it: most files repeat the same MIT, Apache or MPL text under another holder.
+    groups = packages.group_by { [split_copyright(_1.text).last, _1.notice && normalize(_1.notice)] }
     out << "\n#{RULE}\nLICENSE TEXTS\n#{RULE}\n"
     groups.sort_by { |_, pkgs| [pkgs.map(&:license).uniq.sort.join(", "), pkgs.first.name.downcase] }.each do |(text, notice), pkgs|
       out << "\n#{'=' * 80}\n#{pkgs.map(&:license).uniq.sort.join(', ')}, used by:\n"
-      pkgs.map { [_1.name, _1.version].reject(&:empty?).join(" ") }.uniq.each { out << "  " << _1 << "\n" }
+      pkgs.group_by { [_1.name, _1.version].reject(&:empty?).join(" ") }.each do |name, rows|
+        out << "  " << name << "\n"
+        rows.flat_map { split_copyright(_1.text).first }.uniq.each { out << "    " << _1 << "\n" }
+      end
       out << "\n#{text}\n"
       out << "\nNOTICE:\n\n#{notice}\n" if notice
     end
     out
+  end
+
+  # A copyright line opens with "Copyright" and a holder or year, or with a copyright sign. The
+  # Apache appendix's "Copyright [yyyy] [name of copyright owner]" template stays in the text.
+  COPYRIGHT_LINE = /\A(?:Copyright\s+(?:\(c\)|\(C\)|©|\d|[A-Z])|\(c\)\s*\d|©\s*\d|All rights reserved\.?\z)/
+
+  # A license's own title, which may come before its copyright lines ("MIT License").
+  TITLE_LINE = /\A(?:The )?[\w .()-]{0,40}License[\w .(),-]{0,30}\z/
+
+  # [copyright lines, the license text without them]. Only the copyright block that opens the file
+  # (after an optional title) is lifted: a later one belongs to the section it heads, such as the
+  # license of code a project copied in, and stays there.
+  def self.split_copyright(text)
+    lines = normalize(text).lines(chomp: true)
+    title = lines.index { !_1.strip.empty? }
+    start = title && TITLE_LINE.match?(lines[title].strip) && !COPYRIGHT_LINE.match?(lines[title].strip) ? title + 1 : 0
+    stop = start
+    stop += 1 while stop < lines.size && (lines[stop].strip.empty? || COPYRIGHT_LINE.match?(lines[stop].strip))
+    copyright = lines[start...stop].map(&:strip).reject(&:empty?)
+    rest = lines[0...start] + [""] + lines[stop..]
+    [copyright, rest.join("\n").gsub(/\n{3,}/, "\n\n").strip]
   end
 
   def self.normalize(text)
