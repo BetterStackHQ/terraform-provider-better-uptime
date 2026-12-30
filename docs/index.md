@@ -9,7 +9,7 @@ description: |-
 
 [Better Stack Uptime](https://uptime.betterstack.com) provider provides resources to interact with the [Uptime API](https://betterstack.com/docs/uptime/api/getting-started-with-uptime-api/).
 
-> **[Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest)**: one provider and one API token for every Better Stack product, from uptime monitoring and on-call to logs, metrics and errors. This provider keeps getting bug fixes, and new features go into the Better Stack provider. The Better Stack CLI moves your existing resources to it with `betterstack terraform migrate`, without recreating them: follow the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
+> **The [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) replaces this provider.** It manages every Better Stack product, from uptime monitoring and on-call to logs, metrics and errors, with one provider and one API token, and new features go only into it. This provider keeps getting bug fixes. To move your existing resources without recreating them, run `betterstack terraform migrate` from the Better Stack CLI and follow the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
 
 ## Installation
 

@@ -8,7 +8,7 @@ description: |-
 
 # betteruptime_ip_list (Data Source)
 
-> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this data source is [`betterstack_ip_list`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/ip_list). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+> The [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) replaces this provider. There, this data source is [`betterstack_ip_list`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/ip_list). To move your existing resources without recreating them, follow the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
 
 Monitoring IPs lookup.
 
