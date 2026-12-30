@@ -8,6 +8,8 @@ description: |-
 
 # betteruptime_incoming_webhook (Resource)
 
+> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this resource is [`betterstack_incidents_incoming_webhook_integration`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/incidents_incoming_webhook_integration). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+
 https://betterstack.com/docs/uptime/api/list-all-incoming-webhooks/
 
 ## Example Usage

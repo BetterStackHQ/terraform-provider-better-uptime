@@ -8,6 +8,8 @@ description: |-
 
 # betteruptime_heartbeat (Resource)
 
+> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this resource is [`betterstack_heartbeat`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/heartbeat). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+
 https://betterstack.com/docs/uptime/api/heartbeats/
 
 ## Example Usage

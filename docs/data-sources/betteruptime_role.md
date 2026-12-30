@@ -8,6 +8,8 @@ description: |-
 
 # betteruptime_role (Data Source)
 
+> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this data source is [`betterstack_role`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/role). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+
 Look up a team role by name to obtain its ID (for use with `betteruptime_team_member` or the change-role API).
 
 ## Example Usage

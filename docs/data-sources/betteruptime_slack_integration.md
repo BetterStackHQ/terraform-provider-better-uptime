@@ -8,6 +8,8 @@ description: |-
 
 # betteruptime_slack_integration (Data Source)
 
+> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this data source is [`betterstack_incidents_slack_integration`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/incidents_slack_integration). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+
 Slack integration lookup.
 
 ## Example Usage

@@ -8,6 +8,8 @@ description: |-
 
 # betteruptime_google_monitoring_integration (Resource)
 
+> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this resource is [`betterstack_incidents_google_monitoring_integration`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/incidents_google_monitoring_integration). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+
 https://betterstack.com/docs/uptime/api/google-monitoring-integrations/
 
 ## Example Usage

@@ -8,6 +8,8 @@ description: |-
 
 # betteruptime_status_page_resource (Resource)
 
+> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this resource is [`betterstack_status_page`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/status_page). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+
 https://betterstack.com/docs/uptime/api/status-page-resources/
 
 ## Example Usage

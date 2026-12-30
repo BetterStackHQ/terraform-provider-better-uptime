@@ -8,6 +8,8 @@ description: |-
 
 # betteruptime_severity (Data Source)
 
+> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this data source is [`betterstack_severity`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/severity). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+
 Severity lookup.
 
 ## Example Usage

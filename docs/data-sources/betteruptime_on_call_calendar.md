@@ -8,6 +8,8 @@ description: |-
 
 # betteruptime_on_call_calendar (Data Source)
 
+> In the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest), this data source is [`betterstack_on_call_schedule`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/on_call_schedule). The Better Stack provider manages every Better Stack product with one API token, and the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration) moves your existing resources to it without recreating them.
+
 On-call calendar lookup.
 
 ## Example Usage
