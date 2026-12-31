@@ -8,7 +8,7 @@ description: |-
 
 # betteruptime_team_member (Resource)
 
-> Use [`betterstack_team_member`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/team_member) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this resource. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
+> Use [`betterstack_team_member`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/team_member) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this resource. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
 
 Allows managing **non-admin team members** using Terraform. Learn more about [inviting team members](https://betterstack.com/docs/uptime/inviting-team-members/).
 

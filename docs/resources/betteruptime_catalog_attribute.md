@@ -8,7 +8,7 @@ description: |-
 
 # betteruptime_catalog_attribute (Resource)
 
-> Use `attributes` in [`betterstack_catalog_relation`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/catalog_relation) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this resource. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
+> Use `attributes` in [`betterstack_catalog_relation`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/catalog_relation) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this resource. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
 
 https://betterstack.com/docs/uptime/api/catalog-integrations-attributes/
 
