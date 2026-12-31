@@ -8,7 +8,7 @@ description: |-
 
 # betteruptime_monitor (Resource)
 
-> The [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) replaces this provider. There, this resource is [`betterstack_monitor`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/monitor). To move your existing resources without recreating them, follow the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
+> Use [`betterstack_monitor`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/monitor) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this resource. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
 
 https://betterstack.com/docs/uptime/api/monitors/
 

@@ -8,7 +8,7 @@ description: |-
 
 # betteruptime_slack_integration (Data Source)
 
-> The [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) replaces this provider. There, this data source is [`betterstack_incidents_slack_integration`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/incidents_slack_integration). To move your existing resources without recreating them, follow the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
+> Use [`betterstack_incidents_slack_integration`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/incidents_slack_integration) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this data source. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
 
 Slack integration lookup.
 

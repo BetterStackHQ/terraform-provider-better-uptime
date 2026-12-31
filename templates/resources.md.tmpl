@@ -2,7 +2,7 @@
 {{- if eq .Name "betteruptime_amazon_sns_integration" }}{{ $new = "betterstack_incidents_amazon_sns_integration" }}
 {{- else if eq .Name "betteruptime_aws_cloudwatch_integration" }}{{ $new = "betterstack_incidents_aws_cloudwatch_integration" }}
 {{- else if eq .Name "betteruptime_azure_integration" }}{{ $new = "betterstack_incidents_azure_integration" }}
-{{- else if eq .Name "betteruptime_catalog_attribute" }}{{ $new = "betterstack_catalog_relation" }}{{ $is = "an item of `attributes` in" }}
+{{- else if eq .Name "betteruptime_catalog_attribute" }}{{ $new = "betterstack_catalog_relation" }}{{ $is = "`attributes` in" }}
 {{- else if eq .Name "betteruptime_catalog_record" }}{{ $new = "betterstack_catalog_record" }}
 {{- else if eq .Name "betteruptime_catalog_relation" }}{{ $new = "betterstack_catalog_relation" }}
 {{- else if eq .Name "betteruptime_datadog_integration" }}{{ $new = "betterstack_incidents_datadog_integration" }}
@@ -29,8 +29,8 @@
 {{- else if eq .Name "betteruptime_splunk_oncall_integration" }}{{ $new = "betterstack_incidents_splunk_on_call_integration" }}
 {{- else if eq .Name "betteruptime_status_page" }}{{ $new = "betterstack_status_page" }}
 {{- else if eq .Name "betteruptime_status_page_group" }}{{ $new = "betterstack_status_page_group" }}
-{{- else if eq .Name "betteruptime_status_page_resource" }}{{ $new = "betterstack_status_page" }}{{ $is = "an item of `resources` inside `sections` in" }}
-{{- else if eq .Name "betteruptime_status_page_section" }}{{ $new = "betterstack_status_page" }}{{ $is = "an item of `sections` in" }}
+{{- else if eq .Name "betteruptime_status_page_resource" }}{{ $new = "betterstack_status_page" }}{{ $is = "`resources` inside `sections` in" }}
+{{- else if eq .Name "betteruptime_status_page_section" }}{{ $new = "betterstack_status_page" }}{{ $is = "`sections` in" }}
 {{- else if eq .Name "betteruptime_team_member" }}{{ $new = "betterstack_team_member" }}
 {{- end -}}
 ---
@@ -44,7 +44,7 @@ description: |-
 # {{.Name}} ({{.Type}})
 
 {{ if $new -}}
-> The [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) replaces this provider. There, this resource is {{ with $is }}{{ . }} {{ end }}[`{{ $new }}`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/{{ slice $new 12 }}). To move your existing resources without recreating them, follow the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
+> Use {{ with $is }}{{ . }} {{ end }}[`{{ $new }}`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/{{ slice $new 12 }}) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this resource. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
 
 {{ end -}}
 {{ .Description | trimspace }}
