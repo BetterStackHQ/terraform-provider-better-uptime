@@ -8,7 +8,7 @@ description: |-
 
 # betteruptime_on_call_calendar (Resource)
 
-> Use [betterstack_on_call_schedule](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/on_call_schedule) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this resource. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
+> Use the [betterstack_on_call_schedule](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/on_call_schedule) resource in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this one. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
 
 https://betterstack.com/docs/uptime/api/on-call-calendar/
 

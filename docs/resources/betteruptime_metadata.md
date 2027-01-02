@@ -8,7 +8,7 @@ description: |-
 
 # betteruptime_metadata (Resource)
 
-> Use [betterstack_metadata](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/metadata) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this resource. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
+> Use the [betterstack_metadata](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/metadata) resource in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this one. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
 
 https://betterstack.com/docs/uptime/api/metadata/
 
