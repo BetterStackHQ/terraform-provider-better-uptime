@@ -8,7 +8,7 @@ description: |-
 
 # betteruptime_incoming_webhook (Data Source)
 
-> Use [`betterstack_incidents_incoming_webhook_integration`](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/incidents_incoming_webhook_integration) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this data source. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
+> Use [betterstack_incidents_incoming_webhook_integration](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/data-sources/incidents_incoming_webhook_integration) in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this data source. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
 
 Incoming Webhook lookup.
 
