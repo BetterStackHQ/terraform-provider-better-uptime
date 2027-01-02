@@ -5,6 +5,8 @@
 
 Terraform (0.14+) provider for [Better Stack Uptime](https://uptime.betterstack.com/).
 
+> **The [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) replaces this provider.** It manages every Better Stack product, from uptime monitoring and on-call to logs, metrics and errors, with one provider and one API token, and new features go only into it. This provider keeps getting bug fixes. To move your existing resources without recreating them, run `betterstack terraform migrate` from the Better Stack CLI and follow the [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration).
+
 ## Installation
 
 ```terraform

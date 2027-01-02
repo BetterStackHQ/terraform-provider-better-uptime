@@ -8,6 +8,8 @@ description: |-
 
 # betteruptime_grafana_integration (Resource)
 
+> Use the [betterstack_incidents_grafana_integration](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/resources/incidents_grafana_integration) resource in the [Better Stack provider](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest) instead of this one. Migrate your existing resources with a single command, `betterstack terraform migrate`, using the Better Stack CLI. Read more in our [migration guide](https://registry.terraform.io/providers/BetterStackHQ/betterstack/latest/docs/guides/migration). This provider stays supported but won't include new features.
+
 https://betterstack.com/docs/uptime/api/grafana-integrations/
 
 ## Example Usage
